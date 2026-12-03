@@ -53,6 +53,18 @@
 
       <div class="dashboard-grid">
         <div class="score-card">
+          <span>Currently Online</span>
+          <strong id="onlineStudentsCountValue">0</strong>
+        </div>
+        <div class="score-card">
+          <span>Active Accounts</span>
+          <strong id="activeStudentsCountValue">0 / 0</strong>
+        </div>
+        <div class="score-card">
+          <span>Exam Banks</span>
+          <strong id="examCountValue">2</strong>
+        </div>
+        <div class="score-card">
           <span>Total Attempts</span>
           <strong id="totalAttemptsValue">0</strong>
         </div>
@@ -66,6 +78,17 @@
         </div>
       </div>
 
+      <section class="panel">
+        <div class="list-header">
+          <div>
+            <h3>Active Students Right Now</h3>
+            <p class="muted compact-muted">Live status of students currently logged in or taking an exam.</p>
+          </div>
+          <a class="btn secondary" href="admin-students.html">Manage Students</a>
+        </div>
+        <div class="question-list" id="dashboardOnlineStudentsList"></div>
+      </section>
+
       <div class="dashboard-grid">
         <a class="panel dashboard-link" href="admin-questions.html">
           <p class="eyebrow">Questions</p>
@@ -75,7 +98,7 @@
         <a class="panel dashboard-link" href="admin-students.html">
           <p class="eyebrow">Students</p>
           <h3>Create login accounts</h3>
-          <p class="muted">Set usernames, passwords, active status, and approval for each student.</p>
+          <p class="muted">Set usernames, passwords, and active status for each student.</p>
         </a>
         <a class="panel dashboard-link" href="admin-scores.html">
           <p class="eyebrow">Scores</p>

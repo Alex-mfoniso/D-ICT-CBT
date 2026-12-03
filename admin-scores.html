@@ -69,13 +69,19 @@
       <section class="panel">
         <div class="list-header">
           <h3>Saved Scores</h3>
-          <span class="pill pill-soft" id="scoreCountPill">0 Attempts</span>
+          <div class="header-meta">
+            <select class="compact-select" id="scoreExamFilter" aria-label="Filter scores by exam">
+              <option value="all">All Exams</option>
+            </select>
+            <span class="pill pill-soft" id="scoreCountPill">0 Attempts</span>
+          </div>
         </div>
         <div class="score-table-wrap">
           <table class="score-table">
             <thead>
               <tr>
                 <th>Student</th>
+                <th>Exam</th>
                 <th>Date</th>
                 <th>Score</th>
                 <th>Percent</th>

@@ -39,7 +39,7 @@
       <div class="topline">
         <div>
           <p class="eyebrow">Student Accounts</p>
-          <h2>Create logins and control approval status.</h2>
+          <h2>Create logins and manage active student accounts.</h2>
         </div>
       </div>
 
@@ -53,8 +53,14 @@
 
       <section class="panel">
         <div class="list-header">
-          <h3>Student Accounts</h3>
-          <span class="pill pill-soft" id="studentUserCountPill">0 Students</span>
+          <div>
+            <h3>Student Accounts</h3>
+            <p class="muted compact-muted">Create accounts here and monitor who is currently online or taking an exam.</p>
+          </div>
+          <div class="header-meta">
+            <span class="pill pill-soft" id="studentOnlineCountPill">0 Online</span>
+            <span class="pill pill-soft" id="studentUserCountPill">0 Students</span>
+          </div>
         </div>
         <div class="student-grid">
           <section class="panel nested-panel">
@@ -81,7 +87,15 @@
             </div>
           </section>
           <section class="panel nested-panel">
-            <h3>Registered Students</h3>
+            <div class="list-header student-list-header">
+              <h3>Registered Students</h3>
+              <div class="filter-pills" id="studentFilterGroup">
+                <button class="filter-pill active" type="button" data-student-filter="all">All</button>
+                <button class="filter-pill" type="button" data-student-filter="online">Online Now</button>
+                <button class="filter-pill" type="button" data-student-filter="active">Active</button>
+                <button class="filter-pill" type="button" data-student-filter="inactive">Disabled</button>
+              </div>
+            </div>
             <div class="question-list" id="studentUserList"></div>
           </section>
         </div>
